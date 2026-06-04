@@ -1,0 +1,18 @@
+[
+  "test/test_bayesian_inference.py::TestBayesianInference::test_infer_car_does_not_start_with_bad_battery",
+  "test/test_bayesian_inference.py::TestBayesianInference::test_infer_car_starts_with_good_battery",
+  "test/test_bayesian_inference.py::TestBayesianInference::test_infer_with_partial_evidence",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_bent_part",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_initialization",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_inspect_tire_damage",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_loose_lug_nuts",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_no_issues",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_no_spark",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_starter_spin_issue",
+  "test/test_chatbot.py::TestCarTroubleshooting::test_tire_rotation_vibration",
+  "test/test_dialogue_management.py::TestDialogueManager::test_empty_conversation_log",
+  "test/test_dialogue_management.py::TestDialogueManager::test_log_conversation",
+  "test/test_inference_engine.py::TestInferenceEngine::test_engine_initialization",
+  "test/test_inference_engine.py::TestInferenceEngine::test_engine_rule_engine_doesnt_crank",
+  "test/test_inference_engine.py::TestInferenceEngine::test_engine_rule_no_spark"
+]

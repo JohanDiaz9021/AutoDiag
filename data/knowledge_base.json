@@ -1,0 +1,30 @@
+{
+    "symptoms": {
+        "car won't start": {
+            "possible_causes": ["Battery", "Starter motor", "Fuel system"],
+            "questions": [
+                "Does the engine crank when you turn the key?",
+                "Are the dashboard lights turning on?",
+                "Have you checked the fuel level?"
+            ],
+            "solutions": {
+                "Battery": "Check the battery connections and charge or replace the battery if necessary.",
+                "Starter motor": "Inspect the starter motor and replace it if it's faulty.",
+                "Fuel system": "Ensure there is enough fuel and check the fuel pump and fuel filter."
+            }
+        },
+        "unusual noise": {
+            "possible_causes": ["Engine", "Brakes", "Suspension"],
+            "questions": [
+                "Is the noise coming from the engine area?",
+                "Does the noise occur when you apply the brakes?",
+                "Do you hear the noise when driving over bumps?"
+            ],
+            "solutions": {
+                "Engine": "Check for loose components and inspect the engine for any signs of damage.",
+                "Brakes": "Inspect the brake pads and rotors, and replace them if necessary.",
+                "Suspension": "Check the suspension components for wear and replace any damaged parts."
+            }
+        }
+    }
+}
